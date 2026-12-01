@@ -1,10 +1,10 @@
 {
  "demografia": {
-  "hora": "2026-12-01T21:33+00:00",
+  "hora": "2026-12-01T23:32+00:00",
   "age": {
    "13-17": 9,
    "18-24": 327,
-   "25-34": 1033,
+   "25-34": 1031,
    "35-44": 846,
    "45-54": 466,
    "55-64": 179,
@@ -12,8 +12,8 @@
   },
   "gender": {
    "F": 273,
-   "M": 2090,
-   "U": 573
+   "M": 2089,
+   "U": 572
   },
   "country": {
    "DE": 15,
@@ -21,16 +21,17 @@
    "RU": 1,
    "BE": 3,
    "PT": 4,
+   "JP": 1,
    "HN": 10,
-   "DK": 1,
    "PY": 25,
+   "HR": 1,
    "DO": 20,
    "FR": 22,
    "BO": 16,
+   "SA": 1,
    "BR": 38,
    "SE": 5,
    "MA": 3,
-   "ID": 1,
    "GB": 7,
    "IE": 2,
    "CA": 6,
@@ -40,11 +41,10 @@
    "UY": 34,
    "IN": 2,
    "CH": 2,
-   "IQ": 1,
    "IR": 2,
-   "CL": 435,
+   "CL": 434,
    "IT": 17,
-   "MX": 550,
+   "MX": 549,
    "CO": 254,
    "GT": 14,
    "ES": 654,
@@ -63,7 +63,6 @@
    "PL": 1
   },
   "city": {
-   "Chillán, Bío Bío Region": 7,
    "Bucaramanga, Santander": 12,
    "Santiago de Cali, Valle del Cauca": 16,
    "Zaragoza, Aragón": 14,
@@ -77,18 +76,19 @@
    "Salamanca, Castilla y Leon": 9,
    "La Serena, Coquimbo Region": 15,
    "Vigo, Galicia": 8,
-   "Puebla, Puebla": 22,
+   "Puebla, Puebla": 20,
    "Zapopan, Jalisco": 15,
    "Montevideo, Montevideo Department": 20,
    "Bogotá, Distrito Especial": 93,
    "Buenos Aires, Ciudad Autónoma de Buenos Aires": 61,
-   "Barquisimeto, Lara": 8,
    "Morelia, Michoacán de Ocampo": 8,
+   "Barquisimeto, Lara": 8,
    "Córdoba, Córdoba": 19,
    "Gijón, Principality of Asturias": 9,
    "Panama City, Panamá Province": 9,
    "Valladolid, Castilla y Leon": 9,
    "Seville, Andalusia": 23,
+   "La Paz, La Paz Department": 7,
    "Barranquilla, Atlantico": 9,
    "Madrid, Comunidad de Madrid": 87,
    "Valencia, Comunidad Valenciana": 18,
@@ -99,15 +99,15 @@
    "Málaga, Andalusia": 15,
    "Mexico City, Distrito Federal": 187,
    "Colonia Vista Hermosa, State of Mexico": 9,
+   "León, Guanajuato": 7,
    "Guatemala City, Guatemala Department": 9,
    "Santiago, Santiago Metropolitan Region": 286,
    "Guadalajara, Jalisco": 11,
-   "Toluca, State of Mexico": 7,
    "Medellín, Antioquia": 30,
    "Rosario, Santa Fe": 8,
    "Murcia, Region of Murcia": 12,
    "La Plata, Buenos Aires": 13,
-   "Concepción, Bío Bío Region": 14
+   "Concepción, Bío Bío Region": 13
   }
  },
  "historial": [
@@ -341,20 +341,20 @@
   },
   {
    "fecha": "2026-12-01",
-   "hora": "2026-12-01T21:33+00:00",
-   "seguidores": 2940,
+   "hora": "2026-12-01T23:32+00:00",
+   "seguidores": 2941,
    "seguidos": 361,
    "publicaciones": 114,
-   "reach": 3555,
-   "views": 4731,
-   "profile_views": 34,
-   "accounts_engaged": 104,
-   "total_interactions": 123
+   "reach": 3720,
+   "views": 5012,
+   "profile_views": 36,
+   "accounts_engaged": 115,
+   "total_interactions": 137
   }
  ],
  "errores": {},
  "online": {
-  "hora": "2026-12-01T21:33+00:00",
+  "hora": "2026-12-01T23:32+00:00",
   "valores": [
    {
     "end_time": "2026-11-02T08:00:00+0000",
