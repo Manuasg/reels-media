@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-07T12:00:00+01:00",
+  "video": "n3_torre_sietes_C.mp4",
+  "portada": "n3_torre_sietes_portada_C.png",
+  "texto": "La torre crece sin límite. Su última cifra, no.\n\nOposición de Murcia 2018, problema 1b. En 7, 7^7, 7^7^7, …, la última cifra es el resto módulo 10. El orden de 7 módulo 10 es 4 (7⁴ = 2401), así que 7^E mód 10 solo depende de E mód 4. Desde el segundo término, E es una potencia impar de 7, y como 7 ≡ −1 (mód 4), E ≡ 3 (mód 4). Luego el término ≡ 7³ = 343: acaba en 3.\n\nReto: ¿en qué dos cifras acaban esos términos?\n\n#matematicas #congruencias #oposicionesmatematicas #oposicionesmurcia #teoriadenumeros",
+  "prueba": true,
+  "reel": "n3_torre_sietes",
+  "version": "C"
+}

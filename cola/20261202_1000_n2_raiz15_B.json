@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-02T10:00:00+01:00",
+  "video": "n2_raiz15_B.mp4",
+  "portada": "n2_raiz15_portada_B.png",
+  "texto": "Si P(4) = 11 y P(8) = 7, ¿qué raíz entera tiene P?\n\nOposición de Murcia 2006, problema 3. P tiene grado 7 y coeficientes enteros, P(4) = 11 y P(8) = 7. Lema: si P ∈ ℤ[x], (a − b) | P(a) − P(b). Si r es raíz entera, r − 4 | 11 (r ∈ {3, 5, 15, −7}) y r − 8 | 7 (r ∈ {1, 7, 9, 15}): solo queda 15. Y se alcanza: P(x) = (x − 15)(x⁴(x − 4)(x − 8) − 1). El argumento no usa el grado.\n\nReto: ¿existe P con coeficientes enteros, P(1) = 2 y P(3) = 5?\n\n#matematicas #polinomios #oposicionesmatematicas #murcia #aritmetica",
+  "prueba": true,
+  "reel": "n2_raiz15",
+  "version": "B"
+}
