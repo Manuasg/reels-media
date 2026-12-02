@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-09T10:00:00+01:00",
+  "video": "te1_laffer_C.mp4",
+  "portada": "te1_laffer_portada_C.png",
+  "texto": "La curva de Laffer es verdad. La conclusión que se saca de ella, no siempre.\n\nSea τ ∈ [0, 1] el tipo impositivo y B(τ) la base imponible. La recaudación es R(τ) = τ·B(τ). R(0) = 0 es una identidad; R(1) = 0 es una hipótesis de conducta (nadie declara renta si el Estado se queda con toda). Si R es continua y positiva en algún punto, el teorema de Weierstrass garantiza un máximo en (0, 1). Eso es todo lo que afirma la curva de Laffer: no dice dónde está el máximo ni que sea único.\n\nPara localizarlo hace falta un modelo. Con B = B₀(1 − τ)^e (elasticidad constante e respecto de 1 − τ), el máximo está en τ* = 1/(1 + e): con e = 0,25, τ* = 80 %.\n\nLas estimaciones difieren: Diamond y Saez sitúan el máximo para las rentas más altas en un 73 % de tipo marginal combinado (federal, estatal, local, cotizaciones y consumo); modelos dinámicos con capital humano, entre el 22 % y el 49 %. Trabandt y Uhlig estiman que en la UE-14 una bajada de impuestos se autofinancia en parte: un 54 % en el trabajo y un 79 % en el capital (recupera ese porcentaje del coste, no más). «Bajar impuestos aumenta la recaudación» equivale a estar a la derecha del máximo, y eso depende de la elasticidad, que es un dato empírico.\n\nReto: con este modelo, ¿qué elasticidad pone el máximo en el 50 %?\n\nFuentes: Saez, Slemrod y Giertz (2012), Journal of Economic Literature 50(1). Diamond y Saez (2011), Journal of Economic Perspectives 25(4). Cato Journal (2019), revisión de estimaciones dinámicas. Trabandt y Uhlig (2011), Journal of Monetary Economics 58(4). IGM Forum, Chicago Booth (26 jun 2012).\n\n#economia #matematicas #impuestos #curvadelaffer #oposicionesmatematicas",
+  "prueba": true,
+  "reel": "te1_laffer",
+  "version": "C"
+}

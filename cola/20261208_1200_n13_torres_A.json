@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-08T12:00:00+01:00",
+  "video": "n13_torres_A.mp4",
+  "portada": "n13_torres_portada_A.png",
+  "texto": "Cualquier torre de potencias acaba siendo constante módulo m.\n\nOposición de Murcia 2018, problema 1a. Para cualquier sucesión de naturales (aₙ), la sucesión de torres a₁, a₁^a₂, a₁^a₂^a₃, … se hace constante módulo m, para todo m.\n\nHerramienta, el lema de exponentes: si m = ∏ pᵢ^eᵢ, e = máx eᵢ, x, y ≥ e y x ≡ y (mód φ(m)), entonces a^x ≡ a^y (mód m) para todo a. La hipótesis x, y ≥ e no se puede quitar: 1 ≡ 5 (mód φ(8) = 4), pero 2¹ = 2 y 2⁵ = 32 ≡ 0 no son congruentes módulo 8.\n\nDemostración por inducción fuerte sobre m. Sea sₖ la torre que empieza en a₂, de modo que tₖ = a₁^sₖ. La sucesión (sₖ) es no decreciente: si está acotada, es constante desde un término; si no, desde un término sₖ ≥ e. Además (sₖ) es una torre de la misma forma y φ(m) < m, así que por la hipótesis de inducción es constante módulo φ(m) desde un término. El lema concluye.\n\nReto: ¿desde qué término es constante módulo 100 la torre de sietes 7, 7^7, 7^7^7, …, y en qué valor?\n\n#matematicas #potencias #oposicionesmatematicas #oposiciones #aritmetica",
+  "prueba": true,
+  "reel": "n13_torres",
+  "version": "A"
+}
