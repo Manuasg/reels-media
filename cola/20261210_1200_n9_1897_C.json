@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-10T12:00:00+01:00",
+  "video": "n9_1897_C.mp4",
+  "portada": "n9_1897_portada_C.png",
+  "texto": "Las bases parecen aleatorias. Están elegidas para dos primos.\n\nPara todo natural n, 1897 divide a 2903ⁿ − 803ⁿ − 464ⁿ + 261ⁿ.\n\nHerramienta: a − b divide a aⁿ − bⁿ, porque aⁿ − bⁿ = (a − b)(aⁿ⁻¹ + aⁿ⁻²b + ⋯ + bⁿ⁻¹). Además, 1897 = 7 · 271, dos primos distintos.\n\nPara el 7: (2903ⁿ − 803ⁿ) − (464ⁿ − 261ⁿ), con 2903 − 803 = 2100 = 7 · 300 y 464 − 261 = 203 = 7 · 29. Los dos paréntesis son múltiplos de 7.\n\nPara el 271: (2903ⁿ − 464ⁿ) − (803ⁿ − 261ⁿ), con 2903 − 464 = 2439 = 9 · 271 y 803 − 261 = 542 = 2 · 271.\n\nComo mcd(7, 271) = 1 y los dos dividen a la expresión, su producto 1897 también la divide. Comprobación con n = 1: 2903 − 803 − 464 + 261 = 1897.\n\nReto: demuestra que 7 divide a 3²ⁿ⁺¹ + 2ⁿ⁺².\n\n#matematicas #divisibilidad #oposicionesmatematicas #teoriadenumeros #congruencias",
+  "prueba": true,
+  "reel": "n9_1897",
+  "version": "C"
+}
