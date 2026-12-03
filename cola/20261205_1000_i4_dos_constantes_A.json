@@ -1,5 +1,5 @@
 {
-  "publicar_a": "2026-12-04T10:00:00+01:00",
+  "publicar_a": "2026-12-05T10:00:00+01:00",
   "video": "i4_dos_constantes_A.mp4",
   "portada": "i4_dos_constantes_portada_A.png",
   "texto": "Esta ecuación tiene infinitas soluciones, con dos constantes.\n\nOposición de Murcia 2021, problema 3. Hallar todas las f integrables con x·f(x) = ∫₀ˣ f(t) dt para todo x ≠ 0. La hipótesis es integrabilidad, no derivabilidad: con F(x) = ∫₀ˣ f, F es continua, f = F/x es continua en x ≠ 0, y por el TFC (F/x)′ = 0 en ℝ∖{0}. Como ℝ∖{0} no es conexo, f vale c para x > 0, d para x < 0, y f(0) es cualquiera.\n\nReto: ¿qué funciones cumplen x·f(x) = 2∫₀ˣ f?\n\n#matematicas #analisis #oposicionesmatematicas #oposiciones #calculo",

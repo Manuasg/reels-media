@@ -1,5 +1,5 @@
 {
-  "publicar_a": "2026-12-06T12:00:00+01:00",
+  "publicar_a": "2026-12-07T12:00:00+01:00",
   "video": "r12_valor_activo_B.mp4",
   "portada": "r12_valor_activo_portada_B.png",
   "texto": "¿Cuánto vale un piso que da 6 000 € al año?\n\nEl valor de un activo es el valor presente de los flujos que genera. Un piso con un alquiler neto constante de 6 000 €/año vale V = Σ 6 000/(1 + r)ᵗ = y/r (serie geométrica de razón 1/(1 + r) < 1). Con r = 4 %, 150 000 €; con r = 2 %, 300 000 €. Como dV/dr = −y/r², la elasticidad del valor respecto del tipo es −1: si r se reduce a la mitad, V se duplica.\n\nSupuestos del modelo: flujo constante y perpetuo, sin gastos, impuestos ni riesgo, y r constante.\n\nReto: ¿cuánto vale un activo que paga 2 € al año para siempre, con r = 5 %?\n\n#economia #matematicas #finanzas #seriegeometrica #oposicionesmatematicas",

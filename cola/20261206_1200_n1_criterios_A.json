@@ -1,5 +1,5 @@
 {
-  "publicar_a": "2026-12-05T12:00:00+01:00",
+  "publicar_a": "2026-12-06T12:00:00+01:00",
   "video": "n1_criterios_A.mp4",
   "portada": "n1_criterios_portada_A.png",
   "texto": "Un solo criterio para el 7, el 11 y el 13.\n\nN = Σ aᵢ·10ⁱ. Como 10 ≡ 1 (mód 9), N ≡ suma de cifras (mód 9): el criterio del 9 y del 3. Como 10 ≡ −1 (mód 11), N ≡ suma alternada de cifras: el criterio del 11. Y como 1000 ≡ −1 (mód 1001) y 1001 = 7·11·13, la suma alternada de los grupos de tres cifras da el resto módulo 7, 11 y 13 a la vez. Ejemplo: 123 456 789 → 789 − 456 + 123 = 456.\n\nReto: ¿es 1 002 001 múltiplo de 7, de 11 y de 13?\n\n#matematicas #divisibilidad #aritmetica #mates #oposicionesmatematicas",
