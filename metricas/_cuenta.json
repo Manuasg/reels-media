@@ -1,6 +1,6 @@
 {
  "demografia": {
-  "hora": "2026-12-03T13:32+00:00",
+  "hora": "2026-12-03T17:33+00:00",
   "age": {
    "13-17": 9,
    "18-24": 328,
@@ -365,20 +365,20 @@
   },
   {
    "fecha": "2026-12-03",
-   "hora": "2026-12-03T13:32+00:00",
-   "seguidores": 2950,
+   "hora": "2026-12-03T17:33+00:00",
+   "seguidores": 2949,
    "seguidos": 362,
    "publicaciones": 115,
-   "reach": 3168,
-   "views": 4220,
-   "profile_views": 27,
-   "accounts_engaged": 116,
-   "total_interactions": 136
+   "reach": 3488,
+   "views": 4750,
+   "profile_views": 29,
+   "accounts_engaged": 122,
+   "total_interactions": 144
   }
  ],
  "errores": {},
  "online": {
-  "hora": "2026-12-03T13:32+00:00",
+  "hora": "2026-12-03T17:33+00:00",
   "valores": [
    {
     "end_time": "2026-11-04T08:00:00+0000",
