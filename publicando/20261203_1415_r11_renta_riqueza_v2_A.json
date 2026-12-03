@@ -5,5 +5,6 @@
   "texto": "Puedes ganar 100 000 € al año y tener riqueza neta negativa.\n\nLa renta y se mide en €/año; la riqueza neta W, en €, en un instante dado (activos − deudas). Las relaciona la restricción presupuestaria dinámica: dW/dt = r·W + y − c. Con r = 0, W(T) = W(0) + ∫₀ᵀ (y − c) dt. La renta fija la pendiente; la riqueza es el nivel. Por eso una renta alta es compatible con una riqueza neta negativa, y el PIB, que es un flujo, no mide la riqueza de un país.\n\nReto: renta de 2 000 €/mes, consumo de 1 800 €/mes y r = 0. ¿Cuánto varía W en un año?\n\nGuárdalo para tu repaso.\n\n#economia #matematicas #deudas #patrimonio #oposiciones",
   "prueba": true,
   "reel": "r11_renta_riqueza_v2",
-  "version": "A"
+  "version": "A",
+  "inicio": "2026-12-03T13:17:52.133065+00:00"
 }
