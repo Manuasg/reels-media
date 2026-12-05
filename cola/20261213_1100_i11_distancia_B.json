@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-13T11:00:00+01:00",
+  "video": "i11_distancia_B.mp4",
+  "portada": "i11_distancia_portada_B.png",
+  "texto": "Si eliges dos puntos al azar entre cero y uno, ¿a qué distancia quedan?\n\nSean X e Y independientes y uniformes en [0, 1]. Por la independencia, la densidad conjunta es el producto de las marginales: vale 1 en el cuadrado unidad. Por tanto, E|X − Y| = ∬ |x − y| dx dy sobre [0, 1]².\n\nPara quitar el valor absoluto se parte el cuadrado por la diagonal y = x: debajo, x > y; encima, al revés. El integrando es simétrico respecto de la diagonal, así que las dos mitades valen lo mismo:\nE|X − Y| = 2 ∫₀¹ ∫₀ˣ (x − y) dy dx = 2 ∫₀¹ x²/2 dx = 2 · 1/6 = 1/3.\n\nGeométricamente, |x − y| sobre el cuadrado son dos pirámides de base un triángulo de área 1/2 y altura 1: cada una tiene volumen 1/6.\n\nLa intuición de 1/2 falla: |X − Y| solo llega a 1 con los dos puntos en los extremos, un caso de probabilidad cero.\n\nReto: calcula E|X − 1/2|.\n\n#matematicas #probabilidad #integraldoble #oposiciones #calculo",
+  "prueba": true,
+  "reel": "i11_distancia",
+  "version": "B"
+}
