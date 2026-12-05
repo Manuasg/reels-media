@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-25T11:30:00+01:00",
+  "video": "w13_simulacro_D.mp4",
+  "portada": "w13_simulacro_portada_D.png",
+  "texto": "Un examen con tiempo fijo es también un problema de asignación.\n\nEn la parte A hay varios problemas y un tiempo fijo, así que el examen es también un problema de asignación de tiempo.\n\nLos simulacros de Plaza en n pasos usan los exámenes reales de Murcia con su duración. Antes de empezar haces el triaje: decides el orden de los ejercicios y cuántos minutos dedicarás a cada uno. Al terminar, la web compara ese plan con lo que hiciste, y se ve dónde se fue el tiempo.\n\nEl modo rescate entrena el caso peor. Según los criterios de 2025, rigor, conocimiento científico, habilidades técnicas y planteamiento suman 4 de los 10 puntos, y ninguno exige llegar al resultado. En el modo rescate tienes 40 minutos para los cinco ejercicios y no resuelves: escribes qué se pide, qué teoremas usarías, con sus hipótesis, y la estrategia. Eso es lo que se corrige. El modo rescate no cambia tu nivel.\n\nPlaza en n pasos es gratuita (versión de prueba): https://plaza-en-n-pasos.pages.dev/ (enlace también en la biografía).\n\nReto: haz un simulacro y comenta cuántos minutos se desvió tu plan.\n\nFuente: Criterios de valoración, oposiciones de Matemáticas, Región de Murcia, 2025.\n\n#oposicionesmatematicas #optimizacion #oposicionesmurcia #matematicas #gestiondeltiempo",
+  "prueba": true,
+  "reel": "w13_simulacro",
+  "version": "D"
+}
