@@ -10,6 +10,12 @@ Publicador propio de reels para @profedematesenNpasos (sustituye a Metricool par
      --hora 2026-11-09T11:00 B=rendimientos_B.mp4 \
      --hora 2026-11-09T12:00 C=rendimientos_C.mp4
    ```
+   Desde el 13 dic 2026 cada reel lleva **6 versiones** (A cifra, B pregunta, C contradicción, D conexión, E imagen física, F error típico), una cada 30 min de 10:00 a 12:30, con el orden rotado cada día:
+   ```bash
+   python publicador/encolar.py --reel rendimientos --texto descripcion.txt --desde 2026-12-13T10:00 --cada 30 \
+     C=rendimientos_C.mp4 A=rendimientos_A.mp4 B=rendimientos_B.mp4 D=rendimientos_D.mp4 E=rendimientos_E.mp4 F=rendimientos_F.mp4
+   ```
+   `encolar.py` rechaza horas fuera de la franja 9:00-12:45 (la de cron-job.org) y más de una versión con `--normal`.
    Horas en hora de Madrid. Por defecto son **reels de prueba** (solo no seguidores, `graduation_strategy: MANUAL`: Manuel decide desde la app si pasa la ganadora a todos). `--normal` para un reel normal.
 2. GitHub revisa `cola/` cada 15 min y publica lo que toca (puede salir 5-20 min tarde). La ficha pasa a `publicado/` con el enlace, y el vídeo se borra.
 3. Cada mañana guarda las métricas en `metricas/<reel>.json`.

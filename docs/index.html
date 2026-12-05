@@ -145,8 +145,9 @@ h3{font:600 15px "Barlow Condensed",sans-serif;margin:0 0 6px;color:var(--sub);t
   const TZ = "Europe/Madrid";
   const FOLDERS = { cola: "cola", publicando: "proc", publicado: "pub", errores: "err" };
   const LABEL = { cola: "Programado", proc: "Publicando", pub: "Publicado", err: "Error" };
-  const ORDER = { C: 0, A: 1, B: 2 };
-  const HOOK = { A: "cifra", B: "pregunta", C: "contradicción" };
+  const ORDER = { C: 0, A: 1, B: 2, D: 3, E: 4, F: 5 };
+  // Tipos de gancho (6 versiones desde el 13 dic 2026)
+  const HOOK = { A: "cifra", B: "pregunta", C: "contradicción", D: "conexión", E: "imagen física", F: "error típico" };
   const ALIAS = { simplex: ["E3", "Simplex"], cobb_douglas: ["E1", "Cobb-Douglas"], rendimientos: ["E2", "Rendimientos"] };
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -250,7 +251,7 @@ h3{font:600 15px "Barlow Condensed",sans-serif;margin:0 0 6px;color:var(--sub);t
       const reelsToday = byDay[k] || {};
       if (!Object.keys(reelsToday).length) { box.classList.add("empty"); box.append(el("div", "gap", k >= today ? "Sin reel programado" : "Sin reel")); }
       for (const [reel, vers] of Object.entries(reelsToday)) {
-        vers.sort((a, b) => (ORDER[a.version] ?? 9) - (ORDER[b.version] ?? 9));
+        vers.sort((a, b) => (a.hhmm || "").localeCompare(b.hhmm || "") || (ORDER[a.version] ?? 9) - (ORDER[b.version] ?? 9));
         const { code, name } = prettyName(reel);
         const btn = el("button", "reelbtn"); btn.title = "Ver detalle";
         const t = el("div", "reel"); if (code) t.append(el("span", "code", code)); t.append(document.createTextNode(name)); btn.append(t);
@@ -305,11 +306,11 @@ h3{font:600 15px "Barlow Condensed",sans-serif;margin:0 0 6px;color:var(--sub);t
     }
 
     // Qué gancho gana
-    const tally = { A: 0, B: 0, C: 0 }; let n = 0;
-    for (const m of Object.values(metrics)) { const v = verdict(m); if (v && !v.low.includes(v.winner)) { tally[v.winner] = (tally[v.winner] || 0) + 1; n++; } }
+    const tally = {}, part = {}; let n = 0;
+    for (const m of Object.values(metrics)) { const v = verdict(m); if (v && !v.low.includes(v.winner)) { tally[v.winner] = (tally[v.winner] || 0) + 1; n++; Object.keys(m).forEach(x => part[x] = (part[x] || 0) + 1); } }
     const hk = $("hooks"); hk.replaceChildren();
     if (!n) hk.textContent = "Aún no hay pruebas con métricas suficientes.";
-    else { hk.append(el("div", null, `En ${n} prueba(s) con métricas del publicador:`)); const ul = el("ul", "pend"); ["C", "A", "B"].forEach(v => ul.append(el("li", null, `${v} · ${HOOK[v]}: gana ${tally[v] || 0} de ${n}`))); hk.append(ul); }
+    else { hk.append(el("div", null, `En ${n} prueba(s) con métricas del publicador:`)); const ul = el("ul", "pend"); Object.keys(part).sort((a, b) => (ORDER[a] ?? 9) - (ORDER[b] ?? 9)).forEach(v => ul.append(el("li", null, `${v} · ${HOOK[v] || ""}: gana ${tally[v] || 0} de las ${part[v]} pruebas en que participa`))); hk.append(ul); }
 
     // Pendientes
     const pl = $("pend"), bl = $("bloq"); pl.replaceChildren(); bl.replaceChildren();

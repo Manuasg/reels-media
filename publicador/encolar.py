@@ -5,6 +5,10 @@
         --hora 2026-11-09T11:00 B=ruta/rendimientos_B.mp4 \
         --hora 2026-11-09T12:00 C=ruta/rendimientos_C.mp4
 
+    # 6 versiones cada 30 min desde las 10:00, en el orden en que se escriben (orden rotativo):
+    python publicador/encolar.py --reel rendimientos --texto descripcion.txt --desde 2026-12-13T10:00 --cada 30 \
+        C=ruta/rendimientos_C.mp4 A=ruta/rendimientos_A.mp4 B=... D=... E=... F=...
+
 Cada --hora va delante de la versión a la que se aplica (hora de Madrid). Copia vídeos y portada a cola/,
 escribe las fichas, y hace commit + push. Añade --normal para publicar como reel normal (no de prueba),
 y --sin-push para dejarlo solo en local.
@@ -14,7 +18,7 @@ import json
 import shutil
 import subprocess
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -28,20 +32,35 @@ ap.add_argument("--texto", required=True, help="archivo con la descripción")
 ap.add_argument("--portada")
 ap.add_argument("--normal", action="store_true")
 ap.add_argument("--sin-push", action="store_true")
+ap.add_argument("--desde", help="hora de la primera versión; las demás van cada --cada minutos")
+ap.add_argument("--cada", type=int, default=30, help="minutos entre versiones con --desde (30 por defecto)")
 args, resto = ap.parse_known_args()
 
 # pares (hora, VERSION=ruta) en el orden en que vienen
 pares, hora = [], None
+if args.desde:
+    hora = datetime.fromisoformat(args.desde).replace(tzinfo=MADRID)
 for a in resto:
     if a == "--hora":
         hora = "pendiente"; continue
     if hora == "pendiente":
         hora = datetime.fromisoformat(a).replace(tzinfo=MADRID); continue
     if "=" in a and hora:
-        v, ruta = a.split("=", 1); pares.append((hora, v.upper(), Path(ruta))); continue
+        v, ruta = a.split("=", 1); pares.append((hora, v.upper(), Path(ruta)))
+        if args.desde:
+            hora = hora + timedelta(minutes=args.cada)
+        continue
     sys.exit(f"No entiendo «{a}». Usa: --hora AAAA-MM-DDTHH:MM VERSION=video.mp4")
 if not pares:
     sys.exit("No hay ninguna versión que encolar.")
+if args.normal and len(pares) > 1:
+    # Varias versiones casi iguales como reel normal llegarían todas a los seguidores.
+    sys.exit("Con --normal solo se encola una versión (la ganadora).")
+if len({v for _, v, _ in pares}) != len(pares):
+    sys.exit("Hay versiones repetidas.")
+fuera = [f"{v} {c:%H:%M}" for c, v, _ in pares if not (9 <= c.hour <= 12 and (c.hour, c.minute) <= (12, 45))]
+if fuera:
+    sys.exit(f"Fuera de la franja de publicación (9:00-12:45, cron-job.org): {', '.join(fuera)}")
 
 texto = Path(args.texto).read_text(encoding="utf-8").strip()
 hashtags = [w for w in texto.split() if w.startswith("#")]
