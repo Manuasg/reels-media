@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-15T10:00:00+01:00",
+  "video": "i9_derivadas_B.mp4",
+  "portada": "i9_derivadas_portada_B.png",
+  "texto": "¿Cómo eliges n puntos cuyas derivadas sumen n?\n\nOposición de Murcia 2006, cuestión 1. Hipótesis: f continua en [0, 1], derivable en (0, 1), f(0) = 0 y f(1) = 1. Tesis: para todo n ≥ 1 existen 0 < q₁ < q₂ < … < qₙ < 1 con f′(q₁) + … + f′(qₙ) = n.\n\nSe parte [0, 1] en n subintervalos iguales [(k − 1)/n, k/n]. En cada uno, f es continua en el cerrado y derivable en el abierto: por el teorema del valor medio de Lagrange existe qₖ en ((k − 1)/n, k/n) con\nf′(qₖ) = n · [f(k/n) − f((k − 1)/n)].\n\nLos qₖ están en abiertos disjuntos y consecutivos, así que quedan estrictamente ordenados. Sumando las n igualdades, la suma de los incrementos es telescópica: f(1) − f(0) = 1. Total: n.\n\nReto: con las mismas hipótesis, demuestra que existen a y b con 1/f′(a) + 1/f′(b) = 2.\n\n#matematicas #teoremadelvalormedio #oposiciones #calculo #murcia",
+  "prueba": true,
+  "reel": "i9_derivadas",
+  "version": "B"
+}
