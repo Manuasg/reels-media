@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-14T11:30:00+01:00",
+  "video": "r13_capital_humano_E.mp4",
+  "portada": "r13_capital_humano_portada_E.png",
+  "texto": "Cada sueldo futuro encoge al traerlo a hoy. El último, a menos de un tercio.\n\nSi la riqueza es el valor presente de los flujos futuros (I. Fisher), la definición incluye las rentas del trabajo. Ese stock es el capital humano, en la terminología de Gary Becker.\n\nModelo: salario y constante (€/año) durante n años, descontado al tipo r. Capital humano:\nH = Σ_{t=1}^{n} y/(1 + r)ᵗ = y · (1 − (1 + r)⁻ⁿ)/r, una serie geométrica finita.\n\nCon y = 30 000 €, n = 40 y r = 3 %: H ≈ 693 000 €. Sin descontar, 40 × 30 000 € = 1 200 000 €; el último sueldo, traído a hoy, vale unos 9 200 €.\n\nNo figura en ningún balance, pero cumple la definición de riqueza. Crece con y (formación) y con n, así que disminuye con el tiempo: cada año que pasa, n es menor. Por eso, en valor presente, un titulado sin ahorros puede tener más riqueza que un jubilado con la vivienda pagada.\n\nSupuestos: salario constante, sin impuestos ni crecimiento. Con r = 2 % saldrían unos 820 700 €.\n\nReto: ¿cuánto vale ese mismo salario si quedan diez años de vida laboral?\n\nFuentes: I. Fisher (1906), The Nature of Capital and Income. G. S. Becker (1964), Human Capital.\n\n#economia #matematicas #descuento #valorpresente #finanzas",
+  "prueba": true,
+  "reel": "r13_capital_humano",
+  "version": "E"
+}
