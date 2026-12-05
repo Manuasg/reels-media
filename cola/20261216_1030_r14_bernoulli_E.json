@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-16T10:30:00+01:00",
+  "video": "r14_bernoulli_E.mp4",
+  "portada": "r14_bernoulli_portada_E.png",
+  "texto": "La misma subida de mil euros: visible abajo, casi plana arriba.\n\nDaniel Bernoulli (1738) distinguió entre la riqueza W y la utilidad que proporciona, y propuso u(W) = ln W.\n\nu′(W) = 1/W > 0: la utilidad marginal es positiva y decreciente. u″(W) = −1/W² < 0: la función es cóncava.\n\nEfecto de 1 000 € más:\n· con W = 10 000 €: ln(1,1) ≈ 0,095;\n· con W = 1 000 000 €: ln(1,001) ≈ 0,001.\nEl cociente es ≈ 95.\n\nPropiedad que caracteriza al logaritmo: u(λW) − u(W) = ln λ, independiente de W. Con utilidad logarítmica solo importan las variaciones relativas de riqueza. En la terminología de Arrow y Pratt, la aversión relativa al riesgo −W·u″(W)/u′(W) es constante e igual a 1.\n\nLa utilidad logarítmica es un modelo, no una ley empírica: Bernoulli la propuso para resolver la paradoja de San Petersburgo.\n\nReto: con utilidad logarítmica, ¿qué incremento de riqueza necesita quien tiene un millón para obtener la misma utilidad que el otro con mil euros?\n\nFuentes: D. Bernoulli (1738), «Specimen theoriae novae de mensura sortis». K. Arrow (1965) y J. Pratt (1964), medidas de aversión al riesgo.\n\n#economia #matematicas #utilidadmarginal #graficas #microeconomia",
+  "prueba": true,
+  "reel": "r14_bernoulli",
+  "version": "E"
+}
