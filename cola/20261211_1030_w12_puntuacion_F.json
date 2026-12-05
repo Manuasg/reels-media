@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-11T10:30:00+01:00",
+  "video": "w12_puntuacion_F.mp4",
+  "portada": "w12_puntuacion_portada_F.png",
+  "texto": "El error típico: correr hacia el resultado. El desarrollo vale más: tres puntos.\n\nLos criterios de valoración de la parte A en Murcia son públicos. En 2025, cada problema se puntuaba sobre 10 con siete indicadores:\n· rigor del razonamiento: 1\n· conocimiento científico (definiciones y teoremas correctos): 1\n· habilidades técnicas: 1\n· planteamiento: 1\n· desarrollo coherente con el planteamiento: 3\n· resultados correctos: 2\n· presentación y orden: 1\nCada falta de ortografía resta 0,5 puntos, hasta 3.\n\nConsecuencia: el resultado vale 2 de 10. Un resultado correcto sin justificar puntúa poco, y un desarrollo riguroso que no termina puede puntuar bastante.\n\nEn Plaza en n pasos, al ver la solución te corriges con esa rúbrica, indicador a indicador, y la web guarda dónde fallas. Si quieres una segunda opinión, puedes pegar tu hoja en tu propia IA con las instrucciones que prepara la web; esa nota es orientativa.\n\nPlaza en n pasos es gratuita (versión de prueba): https://plaza-en-n-pasos.pages.dev/ (enlace también en la biografía).\n\nReto: ¿qué indicador crees que más puntos te quita?\n\nFuente: Criterios de valoración, oposiciones de Matemáticas, Región de Murcia, 2025.\n\n#oposicionesmatematicas #erroresfrecuentes #oposicionesmurcia #matematicas #opositores",
+  "prueba": true,
+  "reel": "w12_puntuacion",
+  "version": "F"
+}
