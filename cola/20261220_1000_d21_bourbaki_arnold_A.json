@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-20T10:00:00+01:00",
+  "video": "d21_bourbaki_arnold_A.mp4",
+  "portada": "d21_bourbaki_arnold_portada_A.png",
+  "texto": "Una IA ya demuestra en Lean como un medallista de plata.\n\nIdea original de @srijit.math: si la IA domina el rigor formal (Bourbaki), ¿el matemático humano vuelve a la intuición (Arnold)? Aquí la enuncio con fuentes y le pongo dos matices.\n\nDos maneras de exponer las matemáticas. La de Bourbaki: de lo general a lo particular, axiomas, estructuras y casi ningún dibujo; Dieudonné lanzó el «¡Abajo Euclides!» en Royaumont (1959). La de Arnold: las matemáticas son una parte de la física y se aprenden desde los ejemplos (París, 1997).\n\nUn caso: las tres alturas de un triángulo se cortan en un punto. En el dibujo se ve; formalmente, es la identidad (H − A)·(B − C) + (H − B)·(C − A) + (H − C)·(A − B) = 0, que se comprueba término a término.\n\nLa tesis: el estilo formal es el idioma natural de la IA. AlphaProof alcanzó el nivel de plata en la IMO 2024 con demostraciones verificadas en Lean. Dos matices: la escuela rusa también era rigurosa (Kolmogorov axiomatizó la probabilidad en 1933), y la IA ya no solo verifica: también propone estrategias.\n\n¿Tú con qué te quedas en el aula?\n\nReto: demuestra con el producto escalar que las tres alturas de un triángulo se cortan en un punto.\n\nFuentes:\n– Idea: @srijit.math (Instagram), reel «Bourbaki-style mathematics is over», nov. 2026.\n– N. Bourbaki, Éléments de mathématique (1939–1998).\n– Seminario de Royaumont (1959), «À bas Euclide!» (J. Dieudonné).\n– V. I. Arnold, «On teaching mathematics», París, 7 mar 1997 (Russian Math. Surveys 53, 1998).\n– Google DeepMind, AlphaProof (25 jul 2024); Nature (2025).\n– A. N. Kolmogorov, Grundbegriffe der Wahrscheinlichkeitsrechnung (1933).\n\n#matematicas #inteligenciaartificial #lean #oposicionesmatematicas #demostraciones",
+  "prueba": true,
+  "reel": "d21_bourbaki_arnold",
+  "version": "A"
+}

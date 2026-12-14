@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-19T11:00:00+01:00",
+  "video": "n6_modulo6_B.mp4",
+  "portada": "n6_modulo6_portada_B.png",
+  "texto": "¿Módulo qué número se reduce el exponente?\n\nError frecuente: para calcular 3²⁰²⁶ mód 7, reducir el exponente módulo 7. Como 2026 ≡ 3 (mód 7), saldría 3³ = 27 ≡ 6. Es falso.\n\nLas congruencias se conservan en sumas, productos y potencias de exponente fijo: si a ≡ b, entonces aᵏ ≡ bᵏ. Pero el exponente no es un resto módulo 7: es un número de factores.\n\nLo correcto: 7 es primo y no divide a 3, así que, por el pequeño teorema de Fermat, 3⁶ ≡ 1 (mód 7). Como 2026 = 6 · 337 + 4,\n3²⁰²⁶ = (3⁶)³³⁷ · 3⁴ ≡ 3⁴ = 81 ≡ 4 (mód 7).\n\nEl exponente se reduce módulo 6. En general, si mcd(a, m) = 1, el exponente se reduce módulo el orden de a, que divide a φ(m) por el teorema de Euler. Aquí ord₇(3) = 6: las potencias de 3 módulo 7 recorren 3, 2, 6, 4, 5, 1.\n\nReto: calcula el resto de 2²⁰²⁶ entre 7 usando el orden de 2.\n\n#matematicas #aritmeticamodular #oposiciones #congruencias #restos",
+  "prueba": true,
+  "reel": "n6_modulo6",
+  "version": "B"
+}
