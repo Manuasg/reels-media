@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-17T12:00:00+01:00",
+  "video": "n4_fermat_cuadrado_B.mp4",
+  "portada": "n4_fermat_cuadrado_portada_B.png",
+  "texto": "¿Cuándo es este cociente de Fermat un cuadrado perfecto?\n\nOposición de Murcia 2004, problema 2c. Sea p un primo impar. ¿Para qué p es (2^(p−1) − 1)/p un cuadrado perfecto?\n\nPor el pequeño teorema de Fermat, p | 2^(p−1) − 1, así que el cociente es entero. Se pide (2^(p−1) − 1)/p = m².\n\nComo p − 1 es par, p − 1 = 2k y 2^(p−1) − 1 = (2^k − 1)(2^k + 1) = p·m². Los dos factores son impares y se diferencian en 2: todo divisor común divide a 2, así que son coprimos. El primo p divide a uno solo; el otro es coprimo con p y con su compañero y, por la factorización única, es un cuadrado.\n\nCaso 1: 2^k + 1 = s². Entonces 2^k = (s − 1)(s + 1), dos potencias de 2 que se diferencian en 2: 2 y 4. Sale k = 3, p = 7 y cociente 9 = 3².\n\nCaso 2: 2^k − 1 = s². Si k ≥ 2, 2^k − 1 ≡ 3 (mód 4), y ningún cuadrado lo es. Queda k = 1: p = 3 y cociente 1 = 1².\n\nSoluciones: p = 3 y p = 7.\n\nReto: resuelve 2ⁿ + 1 = m² en naturales.\n\n#matematicas #fermat #oposiciones #divisibilidad #teoriadenumeros",
+  "prueba": true,
+  "reel": "n4_fermat_cuadrado",
+  "version": "B"
+}
