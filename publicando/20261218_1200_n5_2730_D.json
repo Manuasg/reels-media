@@ -5,5 +5,6 @@
   "texto": "Dos mil setecientos treinta sale de los divisores de doce.\n\nPequeño teorema de Fermat, en su forma sin hipótesis sobre n: si p es primo, nᵖ ≡ n (mód p) para todo entero n.\n\nConsecuencia: si p − 1 | k, entonces n^(k+1) ≡ n (mód p). Si p | n, los dos lados son 0; si no, n^(p−1) ≡ 1 (mód p), y basta elevar a k/(p − 1).\n\nCon k = 12 sirven los primos con p − 1 divisor de 12: 2, 3, 5, 7 y 13 (el 11 no, porque 10 ∤ 12). Cada uno divide a n¹³ − n. Son primos distintos, así que su producto también la divide:\n2 · 3 · 5 · 7 · 13 = 2730 | n¹³ − n.\n\nNo se puede mejorar: 2730 es el máximo común divisor de todos los valores n¹³ − n (por ejemplo, mcd(2¹³ − 2, 3¹³ − 3) = 2730).\n\nLa misma idea resuelve un problema de Murcia de 2002: n¹⁹⁸⁷ − n es múltiplo de 1987, que es primo.\n\nReto: ¿qué número divide siempre a n⁵ − n?\n\n#matematicas #divisores #teoriadenumeros #oposicionesmatematicas #fermat",
   "prueba": true,
   "reel": "n5_2730",
-  "version": "D"
+  "version": "D",
+  "inicio": "2026-12-18T11:02:32.772170+00:00"
 }
