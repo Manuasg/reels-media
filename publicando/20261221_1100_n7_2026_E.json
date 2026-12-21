@@ -5,5 +5,6 @@
   "texto": "Un cuadrado de baldosas menos otro cuadrado: nunca quedan 2026.\n\nProposición: un entero n es diferencia de dos cuadrados de enteros si y solo si n ≢ 2 (mód 4).\n\nNecesidad: todo cuadrado es 0 o 1 módulo 4, porque (2k)² = 4k² y (2k + 1)² = 4k² + 4k + 1. Por tanto, x² − y² solo puede ser 0, 1 o 3 módulo 4, nunca 2.\n\nSuficiencia: si n = 2k + 1 es impar, n = (k + 1)² − k². Si n = 4k, n = (k + 1)² − (k − 1)².\n\n2026 = 2 · 1013, con 1013 impar: 2026 ≡ 2 (mód 4), y no es diferencia de dos cuadrados. 2027, que es impar, sí: 2027 = 1014² − 1013².\n\nReto: escribe 2028 como diferencia de dos cuadrados.\n\n#matematicas #geometria #cuadrados #oposiciones #teoriadenumeros",
   "prueba": true,
   "reel": "n7_2026",
-  "version": "E"
+  "version": "E",
+  "inicio": "2026-12-21T10:02:28.363108+00:00"
 }
