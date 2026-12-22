@@ -5,5 +5,6 @@
   "texto": "¿Cuánto se puede sustituir capital por trabajo?\n\nSea Y = F(K, L) una función de producción. La relación marginal de sustitución es RMS = F_L / F_K. La elasticidad de sustitución, σ = d ln(K/L) / d ln(F_L/F_K) a lo largo de una isocuanta, mide cuánto cambia la proporción de factores cuando cambia su precio relativo.\n\nCobb-Douglas, Y = K^α L^β: F_L/F_K = (β/α)·(K/L). En logaritmos, una recta de pendiente 1: σ = 1.\n\nCES, Y = (aK^ρ + (1 − a)L^ρ)^(1/ρ), con ρ < 1 y ρ ≠ 0: F_L/F_K ∝ (K/L)^(1−ρ), así que σ = 1/(1 − ρ), constante.\n• ρ = 1: sustitutivos perfectos (isocuantas rectas).\n• ρ → −∞: complementarios perfectos (Leontief, ángulos rectos).\n• ρ → 0: ln Y = ln(aK^ρ + (1 − a)L^ρ)/ρ es 0/0; por L'Hôpital, ln Y → a ln K + (1 − a) ln L, la Cobb-Douglas K^a L^(1−a).\n\nReto: ¿qué ρ da σ = 2?\n\n#economia #matematicas #capitalytrabajo #oposiciones #elasticidad",
   "prueba": true,
   "reel": "e5_ces",
-  "version": "B"
+  "version": "B",
+  "inicio": "2026-12-22T11:32:21.181234+00:00"
 }
