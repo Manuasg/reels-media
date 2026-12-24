@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-26T12:00:00+01:00",
+  "video": "e6_dualidad_F.mp4",
+  "portada": "e6_dualidad_portada_F.png",
+  "texto": "El error típico: dar precio a un recurso que sobra. Su precio sombra es 0.\n\nPrimal: max Z = 3x + 5y, sujeto a x ≤ 4, 2y ≤ 12, 3x + 2y ≤ 18, con x, y ≥ 0. Óptimo: (2, 6), Z = 36.\n\nA cada restricción le corresponde una variable dual, el valor marginal de su recurso. Dual: min W = 4u₁ + 12u₂ + 18u₃, sujeto a u₁ + 3u₃ ≥ 3, 2u₂ + 2u₃ ≥ 5, con u₁, u₂, u₃ ≥ 0.\n\nDualidad débil: para todo par de soluciones factibles, Z ≤ W. Por tanto, si Z = W, las dos son óptimas.\n\nLos precios sombra u = (0; 1,5; 1) son factibles en el dual y dan W = 4·0 + 12·1,5 + 18·1 = 36.\n\nHolgura complementaria: la primera restricción no está saturada (x = 2 < 4), así que su precio dual es cero.\n\nReto: comprueba que u = (0, 2, 1) es factible en el dual. ¿Cuánto vale W, y por qué no puede ser menor que 36?\n\n#economia #matematicas #erroresfrecuentes #preciossombra #holgura",
+  "prueba": true,
+  "reel": "e6_dualidad",
+  "version": "F"
+}
