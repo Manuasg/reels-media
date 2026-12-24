@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-28T10:30:00+01:00",
+  "video": "i12_maximo_E.mp4",
+  "portada": "i12_maximo_portada_E.png",
+  "texto": "Dobla el cuadrado por la diagonal: las dos mitades valen lo mismo.\n\nSe quiere calcular I = ∬ e^{max(x², y²)} dx dy sobre [0, 1]². El integrando es continuo, pero max(x², y²) cambia de expresión al cruzar la diagonal y = x: hay que partir el dominio.\n\nEn T (y ≤ x) el máximo es x²; en el otro triángulo, y². Al intercambiar x e y, un triángulo pasa al otro y el integrando no cambia. Por simetría:\nI = 2 ∬_T e^{x²} dx dy.\n\nFubini, integrando primero en y, de 0 a x:\nI = 2 ∫₀¹ ∫₀ˣ e^{x²} dy dx = 2 ∫₀¹ x·e^{x²} dx = [e^{x²}]₀¹ = e − 1 ≈ 1,718.\n\nEl orden importa: e^{x²} no tiene primitiva elemental, pero x·e^{x²} sí, porque (½·e^{x²})′ = x·e^{x²}.\n\nReto: calcula ∬ max(x, y) dx dy sobre el mismo cuadrado.\n\n#matematicas #simetria #integrales #oposiciones #geometria",
+  "prueba": true,
+  "reel": "i12_maximo",
+  "version": "E"
+}
