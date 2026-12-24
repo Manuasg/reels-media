@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-27T10:00:00+01:00",
+  "video": "h2_weyl_B.mp4",
+  "portada": "h2_weyl_portada_B.png",
+  "texto": "¿Por qué tu tema de espacio afín empieza con un libro de relatividad?\n\nHermann Weyl (Elmshorn, 1885 – Zúrich, 1955) publicó en 1918 Raum, Zeit, Materie (Espacio, tiempo, materia), un tratado de relatividad. Antes de hablar de física, fijó la geometría afín con axiomas.\n\nDefinición: un conjunto de puntos A, un espacio vectorial V y una aplicación A × A → V, (P, Q) ↦ PQ, que cumple:\n1. Fijado P, para cada v ∈ V existe un único Q con PQ = v.\n2. Relación de Chasles: PQ + QR = PR.\n\nNingún punto es privilegiado. Un sistema de referencia es un punto O y una base de V: al cambiarlo cambian las coordenadas, no los vectores entre puntos. Por eso dos puntos se restan (Q − P = PQ), pero no se suman.\n\nEse mismo año apostó con George Pólya, ante doce matemáticos, que en veinte años se abandonaría la propiedad del supremo. Perdió.\n\nReto: demuestra con los dos axiomas que PP = 0.\n\nImágenes, de dominio público o sin restricciones conocidas, vía Wikimedia Commons: retrato de juventud, Fr. Schmelhaus (Zúrich), Smithsonian Libraries; retrato de madurez, ETH-Bibliothek Zürich, Bildarchiv; portada de la traducción francesa (París, 1922), BEIC.\n\n#matematicas #espacioafin #relatividad #oposicionesmatematicas #hermannweyl",
+  "prueba": true,
+  "reel": "h2_weyl",
+  "version": "B"
+}
