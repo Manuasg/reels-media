@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2027-01-02T10:30:00+01:00",
+  "video": "te3_mano_invisible_D.mp4",
+  "portada": "te3_mano_invisible_portada_D.png",
+  "texto": "La mano invisible tiene versión formal: el primer teorema del bienestar.\n\nAdam Smith escribió «una mano invisible» una sola vez en La riqueza de las naciones (1776, libro IV, capítulo 2). La versión formal es el primer teorema fundamental de la economía del bienestar (Arrow, 1951; Debreu, 1951).\n\nHipótesis: agentes precio-aceptantes, mercados completos (también para bienes futuros y contingentes), sin externalidades y preferencias localmente no saciables. Tesis: todo equilibrio competitivo es eficiente en el sentido de Pareto.\n\nDemostración, en una economía de intercambio con precios p, rentas mᵢ y recursos totales ω. Si x′ fuera factible y dominara al equilibrio, p·x′ᵢ > mᵢ para quien mejora y p·x′ⱼ ≥ mⱼ para los demás, por la no saciedad local. Sumando, p·Σx′ᵢ > p·ω: contradicción con que x′ sea factible.\n\nEl teorema no dice nada del reparto. El segundo teorema sí lo aborda: con convexidad, y tras redistribuir las dotaciones, toda asignación eficiente se alcanza como equilibrio (bajo condiciones técnicas habituales).\n\nReto: ¿qué hipótesis falla en un mercado con contaminación?\n\nFuentes: A. Smith (1776), The Wealth of Nations. K. Arrow (1951), «An Extension of the Basic Theorems of Classical Welfare Economics». G. Debreu (1951), «The Coefficient of Resource Utilization». V. L. Smith (1962), Journal of Political Economy. B. Greenwald y J. Stiglitz (1986), Quarterly Journal of Economics.\n\n#economia #matematicas #teorema #bienestar #microeconomia",
+  "prueba": true,
+  "reel": "te3_mano_invisible",
+  "version": "D"
+}
