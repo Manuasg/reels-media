@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-30T12:30:00+01:00",
+  "video": "e8_hormigon_E.mp4",
+  "portada": "e8_hormigon_portada_E.png",
+  "texto": "Cada hormigonera que llega a mi obra lleva detrás casi tonelada y media de CO₂.\n\nUn modelo sencillo de cuánto CO₂ hay en el precio del hormigón.\n\nHipótesis: 300 kg de cemento por m³, con un 75 % de clínker (225 kg); 0,8 t de CO₂ por tonelada de clínker, de las que 0,51 salen de la reacción CaCO₃ → CaO + CO₂; y 80 €/t de CO₂.\n\nCoste por tonelada de clínker = (emisiones − factor × 0,656) × precio\n\n· 2026, factor 97,5 %: unos 2,90 € por m³\n· 2027, factor 95 %: unos 3,20 €\n· 2030, factor 51,5 %: unos 8,30 €\n· 2034, factor 0: unos 14,40 €\n\nLa subida de enero son unos 30 céntimos sobre unos 117 € por m³. El CO₂ no explica una subida grande este enero, pero sí la tendencia de la próxima década.\n\nLímites: supone que la fábrica traslada todo el coste y que el precio del CO₂ no cambia. La Comisión ha propuesto retrasar el calendario (COM(2026) 616), pero no está aprobado.\n\nFuentes: Directiva 2003/87/CE, art. 10 bis; Reglamento (UE) 2023/956, art. 31; Reglamento de Ejecución (UE) 2026/1412 (0,656 derechos por tonelada de clínker gris); subasta de derechos del 14 de diciembre de 2026 (80,86 €/t); precio del HA-25 sin IVA, orientativo, de autopromotor.info.\n\nReto: ¿a qué precio del CO₂ el salto de 2026 a 2027 llegaría a 1 € por m³?\n\n#matematicas #construccion #hormigon #co2 #obra",
+  "prueba": true,
+  "reel": "e8_hormigon",
+  "version": "E"
+}
