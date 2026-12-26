@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2027-01-01T12:30:00+01:00",
+  "video": "i10_orden_C.mp4",
+  "portada": "i10_orden_portada_C.png",
+  "texto": "Imposible en un orden. Dos líneas en el otro.\n\n∫₀¹ ∫_y¹ e^(x²) dx dy = (e − 1)/2 ≈ 0,859\n\nLa integral interior pide una primitiva de e^(x²), y por un teorema de Liouville no existe en términos elementales. Existe como función, porque e^(x²) es continua, pero no se puede escribir con las funciones habituales.\n\nEl recinto es el triángulo de vértices (0, 0), (1, 0) y (1, 1). El integrando es continuo en un compacto, así que el teorema de Fubini permite integrar en el otro orden.\n\nPrimero en x: 0 ≤ y ≤ 1, y ≤ x ≤ 1\nPrimero en y: 0 ≤ x ≤ 1, 0 ≤ y ≤ x\n\nEn el segundo orden, el integrando no depende de y:\n\n∫₀ˣ e^(x²) dy = x·e^(x²)\n∫₀¹ x·e^(x²) dx = [½ e^(x²)]₀¹ = (e − 1)/2\n\nEl paso clave no es una cuenta: es describir el recinto de dos formas.\n\nReto: calcula ∫₀¹ ∫_y¹ sen(x²) dx dy.\n\n#matematicas #calculo #integraldoble #fubini #ingenieria",
+  "prueba": true,
+  "reel": "i10_orden",
+  "version": "C"
+}
