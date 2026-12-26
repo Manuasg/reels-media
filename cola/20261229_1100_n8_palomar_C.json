@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-29T11:00:00+01:00",
+  "video": "n8_palomar_C.mp4",
+  "portada": "n8_palomar_portada_C.png",
+  "texto": "No hace falta saber nada de los números. Basta el palomar.\n\nOposición de Baleares, 2006. Con cuatro enteros cualesquiera a, b, c, d, el número 7 divide a\n\nabcd(a² − b²)(a² − c²)(a² − d²)(b² − c²)(b² − d²)(c² − d²)\n\nLa demostración tiene dos casos:\n\n1. Si 7 divide a alguno de los cuatro, divide al producto. Es el caso que se suele olvidar, y hay que escribirlo.\n2. Si no divide a ninguno, los restos posibles son 1, 2, 3, 4, 5 y 6, y sus cuadrados módulo 7 son 1, 4, 2, 2, 4 y 1. Solo hay tres valores: 1, 2 y 4.\n\nCuatro cuadrados y tres valores posibles: por el principio del palomar, dos son congruentes módulo 7. Su diferencia es múltiplo de 7 y es uno de los factores.\n\nEn el vídeo coinciden b² y d² como ejemplo. La pareja depende de los números, pero siempre existe alguna.\n\nReto: ¿cuántos enteros necesitas para asegurar que hay dos cuya diferencia de cuadrados es múltiplo de 11?\n\n#matematicas #principiodelpalomar #oposicionesmatematicas #razonamiento #demostracion",
+  "prueba": true,
+  "reel": "n8_palomar",
+  "version": "C"
+}
