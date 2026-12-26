@@ -1,0 +1,122 @@
+{
+  "A": {
+    "media_id": "18097744151295673",
+    "permalink": "https://www.instagram.com/reel/DhZ_EHWz4wN/",
+    "publicado": "2026-12-26T09:03:49+0000",
+    "fotos": [
+      {
+        "hora": "2026-12-26T13:30+00:00",
+        "views": 345,
+        "reach": 287,
+        "saved": 1,
+        "shares": 1,
+        "likes": 4,
+        "comments": 0,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 12353,
+        "ig_reels_video_view_total_time": 3557869,
+        "reels_skip_rate": 43.1
+      }
+    ]
+  },
+  "B": {
+    "media_id": "18124791881053981",
+    "permalink": "https://www.instagram.com/reel/DhaChDVBw9s/",
+    "publicado": "2026-12-26T09:33:59+0000",
+    "fotos": [
+      {
+        "hora": "2026-12-26T13:30+00:00",
+        "views": 251,
+        "reach": 225,
+        "saved": 1,
+        "shares": 0,
+        "likes": 3,
+        "comments": 1,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 10885,
+        "ig_reels_video_view_total_time": 2514659,
+        "reels_skip_rate": 41.5
+      }
+    ]
+  },
+  "D": {
+    "media_id": "18039848030672881",
+    "permalink": "https://www.instagram.com/reel/DhaGBurhOMY/",
+    "publicado": "2026-12-26T10:04:30+0000",
+    "fotos": [
+      {
+        "hora": "2026-12-26T13:30+00:00",
+        "views": 9,
+        "reach": 7,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 7263,
+        "ig_reels_video_view_total_time": 50844,
+        "reels_skip_rate": 57.1
+      }
+    ]
+  },
+  "E": {
+    "media_id": "18122674883010791",
+    "permalink": "https://www.instagram.com/reel/DhaJbYShy-v/",
+    "publicado": "2026-12-26T10:34:20+0000",
+    "fotos": [
+      {
+        "hora": "2026-12-26T13:30+00:00",
+        "views": 294,
+        "reach": 262,
+        "saved": 1,
+        "shares": 0,
+        "likes": 6,
+        "comments": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 8878,
+        "ig_reels_video_view_total_time": 2317241,
+        "reels_skip_rate": 54.3
+      }
+    ]
+  },
+  "F": {
+    "media_id": "17996493522080684",
+    "permalink": "https://www.instagram.com/reel/DhaM0mGheqO/",
+    "publicado": "2026-12-26T11:03:40+0000",
+    "fotos": [
+      {
+        "hora": "2026-12-26T13:30+00:00",
+        "views": 190,
+        "reach": 159,
+        "saved": 1,
+        "shares": 0,
+        "likes": 2,
+        "comments": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 11835,
+        "ig_reels_video_view_total_time": 1929204,
+        "reels_skip_rate": 43.8
+      }
+    ]
+  },
+  "C": {
+    "media_id": "18123141115791416",
+    "permalink": "https://www.instagram.com/reel/DhaQTbihMU3/",
+    "publicado": "2026-12-26T11:34:14+0000",
+    "fotos": [
+      {
+        "hora": "2026-12-26T13:30+00:00",
+        "views": 141,
+        "reach": 112,
+        "saved": 2,
+        "shares": 0,
+        "likes": 4,
+        "comments": 0,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 9296,
+        "ig_reels_video_view_total_time": 1041159,
+        "reels_skip_rate": 50
+      }
+    ]
+  }
+}
