@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2027-01-08T10:30:00+01:00",
+  "video": "w14_elo_D.mp4",
+  "portada": "w14_elo_portada_D.png",
+  "texto": "Tu nivel sale de comparar tu nota con la que se esperaba de ti.\n\nEn Plaza en n pasos tu nivel no es una media: se calcula con un sistema Elo, como en el ajedrez, y hay uno por cada bloque.\n\nNivel 1: 800 puntos, 4.º de la ESO\nNivel 7: 2000 puntos, un 5 en un examen de la oposición de Murcia\n\nCada problema tiene una dificultad D y tú tienes un nivel R. Antes de corregirte, el modelo calcula tu resultado esperado:\n\nE = 1 / (1 + 10^((D − R)/400))\n\nDespués te corriges con la rúbrica, y s es tu nota entre diez. El nivel nuevo es R + K·(s − E).\n\nCon K = 40, un 10 en un problema difícil (E = 0,2) suma 32 puntos. El mismo 10 en uno fácil (E = 0,9) suma 4. Por eso, si solo haces problemas fáciles, apenas subes.\n\nK vale 60 en los primeros 8 problemas del bloque, 40 hasta el 25 y 28 a partir de ahí: al principio el nivel se mueve rápido y después se estabiliza.\n\nEs una estimación. Depende de que te corrijas con honestidad y de la dificultad asignada a cada problema.\n\nPlaza en n pasos es gratuita (versión de prueba): https://plaza-en-n-pasos.pages.dev/ (enlace también en la biografía).\n\nReto: si E = 0,9 y sacas un 5, con K = 40, ¿cuánto cambia tu nivel?\n\n#oposicionesmatematicas #matematicas #modelosmatematicos #opositores #elo",
+  "prueba": true,
+  "reel": "w14_elo",
+  "version": "D"
+}
