@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2026-12-31T12:00:00+01:00",
+  "video": "te4_allais_E.mp4",
+  "portada": "te4_allais_portada_E.png",
+  "texto": "Dos parejas de loterías con el mismo 89 % tachado.\n\nTres axiomas sobre una relación de preferencia: completitud, transitividad y continuidad. Con ellos, en ℝⁿ, existe una función de utilidad continua que la representa (Debreu, 1954). Para el riesgo se añade la independencia y se llega a la utilidad esperada (von Neumann y Morgenstern, 1944).\n\nLa paradoja de Allais (1953):\n\nPrimera pareja\nA: 1 millón seguro\nB: 10 % de 5 millones, 89 % de 1 millón, 1 % de nada\n\nSegunda pareja\nC: 11 % de 1 millón, 89 % de nada\nD: 10 % de 5 millones, 90 % de nada\n\nLa mayoría elige A y D. Pero las dos parejas solo se diferencian en el 89 % común, y la independencia pide A con C, o B con D.\n\nRabin (2000): con utilidad esperada, quien rechaza con cualquier riqueza perder 100 o ganar 110 a cara o cruz tiene que rechazar perder 1000 o ganar cualquier cantidad. Es un resultado discutido: Cox y Sadiraj (2006) defienden aplicar la utilidad a la renta y no a la riqueza final.\n\nEn defensa de los axiomas: en Choi, Kariv, Müller y Silverman (2014), una desviación típica más de consistencia se asocia a entre un 15 y un 19 % más de riqueza. Es una asociación, no una prueba de causa.\n\nReto: comprueba que elegir A y D es incompatible con la utilidad esperada.\n\n#matematicas #probabilidad #allais #loterias #economia",
+  "prueba": true,
+  "reel": "te4_allais",
+  "version": "E"
+}
