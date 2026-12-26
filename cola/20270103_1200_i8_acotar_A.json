@@ -1,0 +1,9 @@
+{
+  "publicar_a": "2027-01-03T12:00:00+01:00",
+  "video": "i8_acotar_A.mp4",
+  "portada": "i8_acotar_portada_A.png",
+  "texto": "Esta función nunca pasa de x/b. Y ni siquiera la conocemos.\n\nOposición de Murcia 2018. Sean b > 0 y f: ℝ → ℝ con f(0) = 0 y f′(x) = 1/(1 + b·e^{f(x)}). Probar que f(x) ≤ x/b para todo x > 0.\n\n1. Signo. f′ > 0, así que f es estrictamente creciente; como f(0) = 0, f(x) > 0 si x > 0.\n\n2. Integral primera. Por la regla de la cadena, (f + b·e^f)′ = f′·(1 + b·e^f) = 1. Luego f + b·e^f = x + C, y en x = 0 sale C = b. Queda x = f + b(e^f − 1).\n\n3. Cota. No se puede despejar f en términos elementales, ni hace falta. Como e^y ≥ 1 + y, x ≥ f + b·f, y como f > 0, x ≥ b·f. Luego f(x) ≤ x/b.\n\nEl paso 1 es imprescindible: sin f > 0 no se puede quitar el sumando f. De hecho se obtiene algo mejor: f(x) ≤ x/(1 + b).\n\nReto: demuestra que e^y ≥ 1 + y para todo y real.\n\n#matematicas #oposicionesmatematicas #oposicionesmurcia #derivadas #analisis",
+  "prueba": true,
+  "reel": "i8_acotar",
+  "version": "A"
+}
