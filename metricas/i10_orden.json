@@ -16,6 +16,19 @@
         "ig_reels_avg_watch_time": 10250,
         "ig_reels_video_view_total_time": 2378062,
         "reels_skip_rate": 54.6
+      },
+      {
+        "hora": "2027-01-01T15:14+00:00",
+        "views": 297,
+        "reach": 264,
+        "saved": 2,
+        "shares": 0,
+        "likes": 6,
+        "comments": 0,
+        "total_interactions": 8,
+        "ig_reels_avg_watch_time": 11373,
+        "ig_reels_video_view_total_time": 3002700,
+        "reels_skip_rate": 53.7
       }
     ]
   },
@@ -36,6 +49,19 @@
         "ig_reels_avg_watch_time": 18610,
         "ig_reels_video_view_total_time": 10831509,
         "reels_skip_rate": 53.5
+      },
+      {
+        "hora": "2027-01-01T15:14+00:00",
+        "views": 950,
+        "reach": 785,
+        "saved": 4,
+        "shares": 0,
+        "likes": 16,
+        "comments": 0,
+        "total_interactions": 21,
+        "ig_reels_avg_watch_time": 19447,
+        "ig_reels_video_view_total_time": 15285465,
+        "reels_skip_rate": 51.9
       }
     ]
   },
@@ -56,6 +82,19 @@
         "ig_reels_avg_watch_time": 15544,
         "ig_reels_video_view_total_time": 7648032,
         "reels_skip_rate": 39.9
+      },
+      {
+        "hora": "2027-01-01T15:14+00:00",
+        "views": 834,
+        "reach": 682,
+        "saved": 3,
+        "shares": 0,
+        "likes": 13,
+        "comments": 0,
+        "total_interactions": 17,
+        "ig_reels_avg_watch_time": 15013,
+        "ig_reels_video_view_total_time": 10344497,
+        "reels_skip_rate": 39.4
       }
     ]
   },
@@ -76,6 +115,19 @@
         "ig_reels_avg_watch_time": 7413,
         "ig_reels_video_view_total_time": 859910,
         "reels_skip_rate": 56.7
+      },
+      {
+        "hora": "2027-01-01T15:14+00:00",
+        "views": 141,
+        "reach": 127,
+        "saved": 0,
+        "shares": 1,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 7188,
+        "ig_reels_video_view_total_time": 927374,
+        "reels_skip_rate": 59.7
       }
     ]
   },
@@ -96,6 +148,19 @@
         "ig_reels_avg_watch_time": 18978,
         "ig_reels_video_view_total_time": 151827,
         "reels_skip_rate": 22.2
+      },
+      {
+        "hora": "2027-01-01T15:14+00:00",
+        "views": 18,
+        "reach": 14,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 19398,
+        "ig_reels_video_view_total_time": 271585,
+        "reels_skip_rate": 29.4
       }
     ]
   },
@@ -116,6 +181,19 @@
         "ig_reels_avg_watch_time": 14669,
         "ig_reels_video_view_total_time": 3124624,
         "reels_skip_rate": 34.7
+      },
+      {
+        "hora": "2027-01-01T15:14+00:00",
+        "views": 297,
+        "reach": 263,
+        "saved": 0,
+        "shares": 0,
+        "likes": 3,
+        "comments": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 15858,
+        "ig_reels_video_view_total_time": 4186543,
+        "reels_skip_rate": 36.2
       }
     ]
   }
